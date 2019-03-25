@@ -6,7 +6,9 @@ MIPS Open IDE utilizes izPack for installing MIPS Open IDE on the host machine. 
 
 Figure 4 - Main Installer Screen
 
-Select the “Next” button to proceed with the installation. The MIPS Open IDE release note is shown in Figure 5. Please read over to verify if the contents meet your expectation, and select the “Next” to proceed:![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.15.2.jpg)
+Select the “Next” button to proceed with the installation. The MIPS Open IDE release note is shown in Figure 5. Please read over to verify if the contents meet your expectation, and select the “Next” to proceed:
+
+![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.15.2.jpg)
 
 Figure 5 - MIPS Open IDE Release Notes
 
