@@ -1,0 +1,1 @@
+Viewing program source code in MIPS Open IDE is easy; simply double-click on the file to view in the “Project Explorer” dialog. Doing so opens the source viewing window with the contents of the selected file

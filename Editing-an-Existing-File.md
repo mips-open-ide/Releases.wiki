@@ -1,0 +1,3 @@
+Selecting a file to edit is easy; simply double click on the file name in the “Project Explorer” view. Once selected, the file is presented in the source view. Notice that comments are colored a light green, language keywords are colored magenta, and language statements are colored black. These color codings make it easier to write code in the C/C++ language.
+
+Editing is free-form, simply click on the desired location to edit and start typing.

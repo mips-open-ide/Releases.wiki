@@ -1,0 +1,1 @@
+MIPS Open IDE provides extensive viewing capabilities into the target program, including views of source, disassembly, variables, registers, memory, and ThreadX objects. The following sections describe each of these MIPS Open IDE views.

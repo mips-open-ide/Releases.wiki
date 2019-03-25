@@ -12,3 +12,4 @@ Various components of the IDE have been modified in order to integrate with the 
 
 Furthermore, the IDE is inherently setup to allow any number of new plug-ins from third-parties including but not limited to new HW debug tools and RTOS. This unparalleled versatility makes the IDE the ideal embedded development solution for 
 the embedded developers.
+

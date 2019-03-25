@@ -1,0 +1,1 @@
+Deleting a project file is easy; simply select the file and the “Delete Key.” This will bring the delete file dialog from which simply select “Yes” to delete the file.
