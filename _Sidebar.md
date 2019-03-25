@@ -20,10 +20,27 @@
 [Installing on Linux](Installing-on-Linux)
 
 # Simple Example Project
+[Getting Started](Getting-Started)
+
+[Creating a Project](Creating-a-Project)
+
+[Building the Project](Building-the-Project)
+
+[Debugging the Project](Debugging-the-Project)
 
 # Perspective
 
+[C/C++ Perspective](C-C++-Perspective)
+
+[Debug Perspective](Debug-Perspective)
+
 # Workspace 
+
+[About Workspace](What-is-a-workspace)
+
+[Creating Workspace](Creating-Workspace)
+
+[Deleting Workspace](Deleting-Workspace)
 
 # Projects
 
