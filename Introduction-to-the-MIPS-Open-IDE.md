@@ -1,16 +1,21 @@
+Viosoft Corporation’s MIPS Open IDE is a complete Eclipse-based Integrated Development Environment (IDE) for the MIPS Processors.  
 
-Viosoft Corporation’s MIPS Open IDE is a complete Eclipse-based Integrated Development Environment (IDE) for the MIPS Processors. Based on the Eclipse environment, MIPS Open IDE is fully integrated with MIPS toolchains, hardware debug tools, and simulator.. 
-![MIPS Open-IDE overview](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.08.1.png "image")
+Based on the Eclipse environment, MIPS Open IDE is fully integrated with MIPS toolchains, hardware debug tools, and simulator.
 
-A basic overview of the components of MIPS Open IDE is shown in Figure 1. The version of each of the above components is as follows:
+![MIPS Open-IDE](https://raw.githubusercontent.com/mips-open-ide/Resources/master/wiki/images/03252019/ide-components.png "image")
+
+A basic overview of the components of MIPS Open IDE is shown above. These consists of:
  
-*  Eclipse IDE
-*  GDB
-*  MIPS C Compiler
-*  MIPS Connect
-*  MIPS HW tools / simulator
-*  MIPS devices
+*  The Eclipse IDE
+*  MIPS GDB
+*  MIPS C/C++ toolchain (downloaded separately)
+*  Runtime environments (available separately)
+*  Arriba Connect
+*  MIPS QEMU emulator
+*  MIPS devices (available separately)
 
-Viosoft Corporation has modified various components in order to integrate them, improve the overall development flow, and provide new features such as RTOS aware debugging and managed build.
-Also notice that MIPS Open IDE does not rely on Cygwin for its operation, which makes installation and maintenance much easier.
-Furthermore, MIPS Open IDE is inherently setup to allow any number of new plug-ins, including but not limited to new HW debug tools and RTOS. This unparalleled versatility makes MIPS Open IDE the ideal embedded development solution for MIPS MCU users.
+We modified various components in order to integrate with the IDE, improve the overall development flow, and provide a flexible interface to host future support for additional features such as RTOS aware debugging and managed build.
+
+The MIPS Open IDE does not rely on Cygwin for its operation, making installation and maintenance easier.
+
+The ability to host 3rd-parties plug-ins to support HW debug tools and runtimes makes MIPS Open IDE the ideal embedded development solution for MIPS developers.
