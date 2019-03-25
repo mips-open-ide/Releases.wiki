@@ -6,13 +6,9 @@ Figure 21 - MIPS Open IDE C/C++ Perspective
 
 Note that:
 
-•
+•You can select “C/C++” button to view the C perspective at all time
 
-You can select “C/C++” button to view the C perspective at all time
-
-•
-
-Edit/view source files by double-clicking on it under the Project Explorer
+•Edit/view source files by double-clicking on it under the Project Explorer
 
 At this point, you’re ready to build the MIPS project. Note that you must install the MIPS C compiler toolchain prior to using MIPS Open IDE in order to build this MIPS application. (For other PIC MCUs, you may need to select a different MIPS C compiler.)
 
