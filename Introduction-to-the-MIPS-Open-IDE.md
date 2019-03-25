@@ -7,7 +7,7 @@ A basic overview of the components of MIPS Open IDE is shown in Figure 1. The ve
 *  Eclipse IDE
 *  GDB
 *  MIPS C Compiler
-*  Arriba Connect
+*  MIPS Connect
 *  MIPS HW tools / simulator
 *  MIPS devices
 
