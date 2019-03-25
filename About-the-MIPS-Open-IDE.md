@@ -1,5 +1,3 @@
-Thank you for choosing the MIPS Open IDE
-
 # About This Guide
 This guide provides comprehensive information about the IDE, an Eclipse-based development tool from MIPS Tech, LLC.
 
