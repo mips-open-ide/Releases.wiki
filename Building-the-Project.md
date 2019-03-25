@@ -1,4 +1,4 @@
-ou should see the following MIPS Open IDE desktop in Figure 21.
+You should see the following MIPS Open IDE desktop in Figure 21.
 
 ![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.19.1.png)
 
