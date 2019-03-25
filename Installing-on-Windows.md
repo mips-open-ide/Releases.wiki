@@ -34,26 +34,26 @@ If MIPS Open IDE has previously been installed in the selected path, you will be
 
 ![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.15.5.png)
 
-Figure 8 - Overwriting Existing Installation Confirmation
+Figure 8 - Installation Path Selection
 
 ![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.15.6.png)
 
-Figure 9 - Installation Path Selection
+Figure 9 - Summary of Packages for Installation
 
 The MIPS Open IDE installer presents a summary of packages to be installed in Figure 10. Simply select “Next” to proceed.
 
-![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.15.8.jpg)
+![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.15.7.png)
 
-Figure 10 - Summary of Packages for Installation
+Figure 10 - Installation
 
 Once “Next” is selected, MIPS Open IDE shall begin to copy the selected packages into the installation directory, shown in Figure 11.
 
-![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.15.8.jpg)
+![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.15.8.png)
 
-Figure 11 - Copying of Packages into Installation Directory
+Figure 11 - Setup Shortcuts
 
 After all the MIPS Open IDE files have been copied, one final dialog is presented in Figure 12. Simply select the “Finish” button to complete the installation of MIPS Open IDE. You are now ready to use MIPS Open IDE for MIPS Processors!
 
-![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.15.9.jpg)
+![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.15.9.png)
 
 Figure 12 - Installation Finished
