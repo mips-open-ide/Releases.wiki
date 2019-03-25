@@ -4,4 +4,5 @@
 [Getting Help](Getting-Help)
 
 [Sharing is Caring](Sharing-Is-Caring)
-# Introduction to the MIPS Open IDE
+
+# Intro to the IDE
