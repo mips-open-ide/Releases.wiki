@@ -10,3 +10,5 @@
 [About the IDE](Introduction-to-the-MIPS-Open-IDE)
 
 [Requirements & Constraints](Requirements-Constraints)
+
+[Overview](Overview)
