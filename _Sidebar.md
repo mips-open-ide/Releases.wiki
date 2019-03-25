@@ -6,3 +6,5 @@
 [Sharing is Caring](Sharing-Is-Caring)
 
 # Intro to the IDE
+
+[About the IDE](Introduction-to-the-MIPS-Open-IDE)
