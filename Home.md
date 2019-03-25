@@ -1,1 +1,1 @@
-Welcome to the Releases wiki!
+Welcome to the MIPS Open IDE Wiki!
