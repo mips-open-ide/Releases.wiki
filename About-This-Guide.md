@@ -6,6 +6,3 @@ The MIPS Open IDE is intended for the embedded real-time software developer usin
 ## Guide Conventions
 _Italics_ typeface denotes book titles, emphasizes important words, and indicates variables.
 **Boldface** typeface denotes file names, key words, and further emphasizes important words and variables.
-
-## Sharing Is Caring
-At some point, you're bound to get stuck.  Should you find a way forward, either through information here or elsewhere, do take time to share/post your experience so our IDE team and those users who come after you can benefit from your wisdom.
