@@ -1,6 +1,7 @@
 Viosoft Corporation’s MIPS Open IDE is a complete Eclipse-based Integrated Development Environment (IDE) for the MIPS Processors. Based on the Eclipse environment, MIPS Open IDE is fully integrated with MIPS toolchains, hardware debug tools, and simulator.
 
 ![Overview IDE](https://github.com/mips-open-ide/manual_resources/blob/master/wiki/images/OverviewOfIDEComponents.png)
+
 *Overview IDE*
 
 A basic overview of the components of MIPS Open IDE is shown in Figure 1. The version of each of the above components is as follows:
