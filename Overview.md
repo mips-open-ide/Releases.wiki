@@ -5,7 +5,7 @@ The IDE includes or works with the following components:
 * The Eclipse IDE
 * MIPS GDB
 * MIPS standalone and embedded Linux toolchains
-* Arriba Connect debug framework
+* MIPS Connect debug framework
 * MIPS simulator (QEMU)
 
 Various components of the IDE have been modified in order to integrate with the MIPS architecture, improve the overall development flow, and provide new features such as RTOS aware debugging and managed build.  The Windows version of the IDE does not rely on Cygwin for its operation, which makes installation and maintenance much easier.
