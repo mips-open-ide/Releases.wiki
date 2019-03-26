@@ -46,6 +46,8 @@
 
 # Projects
 
+### MIPS Embedded Linux Project
+
 [Creating Project](Creating-Project)
 
 [Creating Source Files](Creating-Source-Files)
@@ -53,6 +55,46 @@
 [Importing Source Files](Importing-Source-Files)
 
 [Building the Executable](Building-the-Executable)
+
+### MIPS Standalone Embedded Project
+
+[Creating Project](Creating-an-STAND-Project)
+
+[Creating Source Files](Creating-Source-Files-STAND-Project)
+
+[Importing Source Files](Importing-Source-Files-STAND-Project)
+
+[Building the Executable](Building-the-Executable-STAND-Project)
+
+[Closing Project](Closing-Project)
+
+[Modifying Projects](Modifying-Projects)
+
+[Deleting Project](Deleting-Project)
+
+### MIPS C Compiler Settings
+
+[General Settings](General-Settings)
+
+[Errors and Warning Settings](Errors-and-Warning-Settings)
+
+[Optimization Settings](Optimization-Settings)
+
+### MIPS Linker Settings
+
+[General Options](General-Options)
+
+[Symbols and Macros](Symbols-and-Macros)
+
+[Libraries Options](Libraries-Options)
+
+[Diagnostic Options](Diagnostic-Options)
+
+### MIPS Assembler Settings
+[General Settings](General-Settings)
+
+[Other Options](Other-Options)
+
 
 # Creating & Editing Files
 
