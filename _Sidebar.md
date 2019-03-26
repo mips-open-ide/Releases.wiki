@@ -19,6 +19,8 @@
 
 [Installing on Linux](Installing-on-Linux)
 
+[Install Host Tools](Installing-host-tools)
+
 # Simple Example Project
 [Getting Started](Getting-Started)
 
