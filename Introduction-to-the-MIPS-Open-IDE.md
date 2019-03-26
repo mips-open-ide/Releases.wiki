@@ -10,7 +10,7 @@ A basic overview of the components of MIPS Open IDE is shown above and consists 
 *  MIPS GDB
 *  MIPS C/C++ toolchain (downloaded separately)
 *  Runtime environments (available separately)
-*  Arriba Connect
+*  MIPS Connect
 *  MIPS QEMU emulator
 *  MIPS devices (available separately)
 
