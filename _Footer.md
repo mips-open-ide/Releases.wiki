@@ -1,1 +1,1 @@
-Copyright(c) MIPS Tech, LLC. 2019.
+Copyright(c) 2019.  MIPS Tech, LLC
