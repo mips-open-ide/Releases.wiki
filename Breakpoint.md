@@ -8,6 +8,6 @@ Selecting the “Resume” button again will cause the demonstration program to 
 
 As mentioned previously, breakpoints can be removed simply by double-clicking on them. Alternatively, they can be removed or disabled via the “Breakpoints” dialog. Right-clicking on the breakpoint in this dialog provides selections for the specific breakpoint, shown in Figure 68.
 
-![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.67.2.jpg)
+![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.67.2.png)
 
 Figure 68 - Displaying List of Breakpoints
