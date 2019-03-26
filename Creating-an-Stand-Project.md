@@ -1,5 +1,5 @@
 Creating an MIPS Embedded Linux project is very similar to creating a standalone project – the biggest difference is the project type selection in the creation process. MIPS Embedded Linux projects come with source files from the respective RTOS to enable successful generation of an executable utilizing the API from said RTOS.
-Below is the new project wizard dialog, which has selections for both types of projects. You can see that MIPS Embedded Linux, and Standalone Embedded are two project types supported by MIPS IDE in Figure 40.
+Below is the new project wizard dialog, which has selections for both types of projects. You can see that MIPS Embedded Linux, and Standalone Embedded are two project types supported by MIPS Open IDE in Figure 40.
  
 ![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.35.1.png)
 
