@@ -1,0 +1,1 @@
+Creating new source files for an executable project is straightforward; simply follow the file creation instructions found in Creating & Editing Files section. The examples that follow in this chapter are focused on importing existing files, which is typically the more common operation.
