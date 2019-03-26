@@ -6,7 +6,7 @@ Figure 73 - Selecting Variables View
 
 Global variables can be added by simply right-clicking on any valid entry in the “Variables” display area and selecting the “Add Global Variables” option, as shown in Figure 74.
 
-![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.75.2.jpg)
+![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.75.2.png)
 
 Figure 74 - Adding Global Variables
 
