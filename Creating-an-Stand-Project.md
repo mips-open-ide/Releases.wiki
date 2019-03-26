@@ -3,7 +3,7 @@ Below is the new project wizard dialog, which has selections for both types of p
  
 ![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.35.1.png)
 
-Figure 40 - MIPS Project Types Supported by MIPS IDE
-Note the Debug and Release options in the dialog. These options allow MIPS IDE to manage two different configurations of the same project. The Debug configuration typically contains settings appropriate for developing and debugging the code in the project, while the Release configuration typically has settings appropriate for finished production code—the main difference being the lack of debug symbols and perhaps higher optimization settings in the Release configuration. The examples in this guide use the Debug configuration.
+Figure 40 - MIPS Project Types Supported by MIPS Open IDE
+Note the Debug and Release options in the dialog. These options allow MIPS Open IDE to manage two different configurations of the same project. The Debug configuration typically contains settings appropriate for developing and debugging the code in the project, while the Release configuration typically has settings appropriate for finished production code—the main difference being the lack of debug symbols and perhaps higher optimization settings in the Release configuration. The examples in this guide use the Debug configuration.
 
 ![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.35.2.png)
