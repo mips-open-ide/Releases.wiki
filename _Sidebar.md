@@ -91,7 +91,7 @@
 [Diagnostic Options](Diagnostic-Options)
 
 ### MIPS Assembler Settings
-[General Settings](General-Settings)
+[General Settings](Assembler-General-Settings)
 
 [Other Options](Other-Options)
 
