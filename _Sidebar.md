@@ -58,13 +58,13 @@
 
 ### MIPS Standalone Embedded Project
 
-[Creating Project](Creating-an-STAND-Project)
+[Creating Project](Creating-an-Stand-Project)
 
-[Creating Source Files](Creating-Source-Files-STAND-Project)
+[Creating Source Files](Creating-Source-Files-Stand-Project)
 
-[Importing Source Files](Importing-Source-Files-STAND-Project)
+[Importing Source Files](Importing-Source-Files-Stand-Project)
 
-[Building the Executable](Building-the-Executable-STAND-Project)
+[Building the Executable](Building-the-Executable-Stand-Project)
 
 [Closing Project](Closing-Project)
 
