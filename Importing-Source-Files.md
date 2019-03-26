@@ -2,7 +2,7 @@ Importing files into the newly created project is straightforward; simply drag a
 
 Files may also be imported to the project through menu selections. To explicitly import one or more files, “right-click” on the project as shown and select the Import menu selection as shown in Figure 35.
 
-![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.33.1.jpg)
+![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.33.1.png)
 
 Figure 35 - Import Menu Selection
 
