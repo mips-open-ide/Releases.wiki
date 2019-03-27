@@ -1,6 +1,6 @@
 Viewing variables in MIPS Open IDE is easy; simply select the Windows->Show Views->Variables as shown in Figure 73.
 
-![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.75.1.jpg)
+![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.75.1.png)
 
 Figure 73 - Selecting Variables View
 
