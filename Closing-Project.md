@@ -7,6 +7,6 @@ Figure 42 - Closing Project Menu Selection
 
 Below is the C/C++ perspective with the project in a closed state.
 
-![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.39.2.jpg)
+![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.39.2.png)
 
 Figure 43 - C/C++ Perspective in Closed State
