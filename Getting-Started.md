@@ -4,7 +4,7 @@ At this point you will observe the MIPS Open IDE Workspace Launcher dialog in Fi
 
 More on Eclipse projects and the workspace can be found in the Eclipse documentation: [http://help.eclipse.org/kepler/index.jsp](http://help.eclipse.org/kepler/index.jsp)
 
-![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.17.1.jpg)
+![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.17.1.png)
 
 Figure 13 - Workspace Selection
 
