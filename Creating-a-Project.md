@@ -1,6 +1,6 @@
 From the MIPS Open IDE workbench, you can begin to create a project for a MIPS MCU. Start by selecting File->New->Project to show the New Project Dialog in Figure 15:
 
-![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.18.1.jpg)
+![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.18.1.png)
 
 Figure 15 - New Project Dialog
 
