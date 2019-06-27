@@ -20,7 +20,7 @@ Once “**Next**” is selected, MIPS Open IDE presents the packages to install 
 
 Once “**Next**” is selected, MIPS Open IDE installer presents the installation path in Figure 9. You can choose to keep the recommended installation path, or enter an alternative. Select “**Next**” to continue.
 
-![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.15.5.jpg)
+![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.15.5.png)
 
 If MIPS Open IDE has previously been installed in the selected path, you will be asked whether or not to overwrite the existing installation as shown. It is strongly recommended that you select an alternate path in this case
 
