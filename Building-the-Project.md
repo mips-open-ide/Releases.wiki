@@ -14,7 +14,7 @@ At this point, you’re ready to build the MIPS project. Note that you must inst
 
 Building is simply done by clicking on the build button in the toolbar, shown in Figure 22.
 
-![Fig22.png](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.19.2.jpg)
+![Fig22.png](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.19.2.png)
 
 Figure 22 - Build Button in Toolbar
 
