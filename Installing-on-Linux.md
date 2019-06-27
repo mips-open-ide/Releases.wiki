@@ -32,7 +32,7 @@ The MIPS Open IDE installer presents a summary of packages to be installed. Simp
 
 Once “**Next**” is selected, MIPS Open IDE shall begin to copy the selected packages into the installation directory.
 
-![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.15.8.jpg)
+![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.15.8.png)
 
 After all the MIPS Open IDE files have been copied, one final dialog is presented below. Simply select the “**Finish**” button to complete the installation of MIPS Open IDE. 
 
