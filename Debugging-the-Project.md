@@ -12,13 +12,9 @@ Figure 25 - Opening Debug Configuration Dialog
 
 From the Debug Configuration Dialog:
 
-•
+•  Select MIPS Config in the launch list
 
-Select MIPS Config in the launch list
-
-•
-
-Double click on the plus icon in the toolbar to create a new debug configuration for the MIPS project
+•  Double click on the plus icon in the toolbar to create a new debug configuration for the MIPS project
 
 You should see the Main Debug Tab shown in Figure 26:
 
