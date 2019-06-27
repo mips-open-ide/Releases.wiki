@@ -45,7 +45,6 @@
 [Deleting Workspace](Deleting-Workspace)
 
 # Projects
-
 ### MIPS Embedded Linux Project
 
 [Creating Project](Creating-Project)
@@ -55,6 +54,18 @@
 [Importing Source Files](Importing-Source-Files)
 
 [Building the Executable](Building-the-Executable)
+
+### MIPS freeRTOS Project
+
+[Creating Project](Creating-freeRTOS-Project)
+
+[Creating Source Files](Creating-freeRTOS-Source-Files)
+
+[Importing Source Files](Importing-freeRTOS-Source-Files)
+
+[Building the Executable](Building-freeRTOS-the-Executable)
+
+[Debug with hardware](Debug-freeRTOS-with-hardware)
 
 ### MIPS Standalone Embedded Project
 
