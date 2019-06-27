@@ -6,7 +6,7 @@ Figure 24 - Debug Configuration Dialog
 
 Now you can debug the “MIPS” application by selecting Run->Debug Configurations, or by clicking on the tiny down arrow next to the cockroach and select “Debug Configurations” as shown in Figure 25.
 
-![Fig25.png](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.20.2.jpg)
+![Fig25.png](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.20.2.png)
 
 Figure 25 - Opening Debug Configuration Dialog
 
@@ -24,7 +24,7 @@ Figure 26 - Main Debug Tab
 
 At this point, MIPS Open IDE should offer the Debug perspective and you shall accept, as shown in Figure 27
 
-![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.20.4.jpg)
+![](https://raw.githubusercontent.com/mips-open-ide/manual_resources/master/wiki/images/MIPS_IDE_User_Guide.1.20.4.png)
 
 Figure 27 - Switching to Debug Perspective
 
