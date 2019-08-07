@@ -11,13 +11,13 @@ This issue can be resolved either by modifying the project settings to utilize E
 The **make** program and utilities needed build Ubuntu/Debian packages can be installed on an Ubuntu Linux host by,
 
 ```
-% sudo apt-get install build-essential
+$ sudo apt-get install build-essential
 ```
 
 Upon completion, check if **make** is available:
 
 ```
-% which make
+$ which make
 /usr/bin/make
 ```
 
